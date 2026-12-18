@@ -2,7 +2,10 @@
 
 Laboratorio interactivo de macroeconomía para estudiar y preparar la prueba oral. Las curvas se mueven con perillas y los escenarios se recorren paso a paso, del corto al largo plazo.
 
-**Ábrelo aquí:** https://aguvivanco.github.io/laboratorio-macro/
+**Ábrelo aquí:**
+
+- GitHub Pages: https://aguvivanco.github.io/laboratorio-macro/
+- Netlify: https://lab-macro-isml.netlify.app
 
 ## Qué tiene
 
@@ -18,6 +21,6 @@ Laboratorio interactivo de macroeconomía para estudiar y preparar la prueba ora
 
 ## Cómo usarlo
 
-No hay que instalar nada: es un solo archivo, `index.html`. Se abre en el navegador desde el link de arriba o descargando el archivo.
+No hay que instalar nada: es un solo archivo, `index.html`. Se abre en el navegador desde los links de arriba o descargando el archivo.
 
 Es material de estudio: los modelos son simplificados y los números son ilustrativos.
